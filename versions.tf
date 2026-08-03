@@ -11,10 +11,4 @@ terraform {
       version = ">= 0.13"
     }
   }
-
-  provider_meta "tfe" {
-    user_agent = [
-      "github.com/dsohqlab/terraform-tfe-organization"
-    ]
-  }
 }
